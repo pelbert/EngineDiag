@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/dashboard.tsx","./src/components/faultlist.tsx","./src/components/gaugebar.tsx","./src/components/metriccard.tsx","./src/hooks/useenginediagnostics.ts","./src/services/diagnostics.ts","./src/types/yanmar.ts"],"version":"5.6.3"}
