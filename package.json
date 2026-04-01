@@ -3,10 +3,6 @@
   "version": "0.1.0",
   "description": "Web dashboard for Yanmar-style engine diagnostics (mock or REST API)",
   "type": "module",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/YOUR_USERNAME/enginediag.git"
-  },
   "license": "MIT",
   "scripts": {
     "dev": "vite",

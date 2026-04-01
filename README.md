@@ -39,13 +39,15 @@ git add .
 git commit -m "Initial commit: EngineDiag dashboard"
 ```
 
-On GitHub: **New repository** → create **enginediag** (no README/license if you already have them locally), then:
+On GitHub: **New repository** → create the repo (no README if you already committed locally). On the repo page, click **Code** → copy the **HTTPS** URL (it looks like `https://github.com/<you>/<repo>.git`). Then:
 
 ```bash
-git remote add origin https://github.com/YOUR_USERNAME/enginediag.git
+git remote add origin <paste the URL you copied>
 git branch -M main
 git push -u origin main
 ```
+
+If `origin` already exists with a bad URL: `git remote remove origin`, then `git remote add origin` again with the copied URL.
 
 `.gitignore` excludes `node_modules`, `dist`, and `.env`.
 
